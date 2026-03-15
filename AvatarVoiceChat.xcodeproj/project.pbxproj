@@ -1,0 +1,644 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05958CB441AA46D6B2F31BD8 /* SessionConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA0A044EF472422096BE3218 /* SessionConfig.swift */; };
+		1AFF5A2CA24C45379746B746 /* WebRTCClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA9E439B9C7949C9AFFB56A3 /* WebRTCClient.swift */; };
+		3EE68DFEBF274C1BA0555949 /* ConversationMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF177EDFA0540C3B78BF3CB /* ConversationMessage.swift */; };
+		4235E08D7E534DBBBEA4DC2B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2107F5172FFE41E4AA873CEF /* ContentView.swift */; };
+		46CCB7323D72484B98CE765A /* RealtimeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EE53ACB47324BD1AC03D657 /* RealtimeModels.swift */; };
+		480B6FF6B2F24A0F9EDC22A5 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B99CB2251B58443C93BF7913 /* HomeView.swift */; };
+		493D9E751D6142F7A6A5E24F /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 292456BBB6B0410BBBC840A3 /* WebRTC */; };
+		57B571774AAF4ABD9C8B48B6 /* AvatarVoiceChatTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7317D73D0C914DB3867DC9A8 /* AvatarVoiceChatTests.swift */; };
+		58DA22DC12FB4FAE96406CDA /* LocalCartoonAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333087B53F254CF0A3030A66 /* LocalCartoonAvatarView.swift */; };
+		5F2F41F7C73348D09DD8FFC1 /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A53363D6A1304B8ABB9DD697 /* AvatarView.swift */; };
+		73F49A5A45E646279FF35BDF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BB1D48402304750B70AECC2 /* SettingsView.swift */; };
+		9473772FD4174945A831C774 /* AppLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8EB9003AD5446578A041F60 /* AppLogger.swift */; };
+		9B83C4DFDD2B42578A05424E /* AmplitudeAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08B032EE9D444FA2AE74B281 /* AmplitudeAnalyzer.swift */; };
+		A84447633BBB4BF3B23DF3B5 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ED5563828FA4CE9AC1B4DC1 /* AppSettings.swift */; };
+		A8780D323F074C4E9847308E /* AvatarVoiceChatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 662EB73C7D6248508E991FAF /* AvatarVoiceChatApp.swift */; };
+		B434206EA7D2475DA7BF43D3 /* OpenAIRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88A232AA1CE40939E090F43 /* OpenAIRealtimeService.swift */; };
+		C27A78C51CAC4E5EBBCF283D /* HapticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A99ED545D987422F9FBA9F86 /* HapticsManager.swift */; };
+		C889255765BC495A932241B3 /* APIKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 654126FDBE6A46169D715C41 /* APIKeyManager.swift */; };
+		CB5609F7EB7740D284505670 /* AvatarRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E866C1165EE04D949787412A /* AvatarRenderer.swift */; };
+		E982F40384BC49F48D6FAD7C /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC511675E4245558C300247 /* HomeViewModel.swift */; };
+		F5C499953D18488F9753A0DC /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B54DE79A3B0248D087F24877 /* AudioSessionManager.swift */; };
+		F916020115834494838C2CD6 /* MockRealtimeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443C3D87D8C842FF8C5E5B71 /* MockRealtimeService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D085161A716E41FB99A9D07A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D212ABFC388745E09F0D5F68 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4AF02779AE854CA5B11321F5;
+			remoteInfo = AvatarVoiceChat;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08B032EE9D444FA2AE74B281 /* AmplitudeAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmplitudeAnalyzer.swift; sourceTree = "<group>"; };
+		0ED5563828FA4CE9AC1B4DC1 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		2107F5172FFE41E4AA873CEF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		2FFEBB9585C940E195967FBE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		333087B53F254CF0A3030A66 /* LocalCartoonAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCartoonAvatarView.swift; sourceTree = "<group>"; };
+		443C3D87D8C842FF8C5E5B71 /* MockRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockRealtimeService.swift; sourceTree = "<group>"; };
+		654126FDBE6A46169D715C41 /* APIKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeyManager.swift; sourceTree = "<group>"; };
+		662EB73C7D6248508E991FAF /* AvatarVoiceChatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarVoiceChatApp.swift; sourceTree = "<group>"; };
+		6784E9225FB44C47876DCFBF /* AvatarVoiceChat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AvatarVoiceChat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7317D73D0C914DB3867DC9A8 /* AvatarVoiceChatTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarVoiceChatTests.swift; sourceTree = "<group>"; };
+		7BB1D48402304750B70AECC2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8EE53ACB47324BD1AC03D657 /* RealtimeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeModels.swift; sourceTree = "<group>"; };
+		A53363D6A1304B8ABB9DD697 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
+		A88A232AA1CE40939E090F43 /* OpenAIRealtimeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIRealtimeService.swift; sourceTree = "<group>"; };
+		A99ED545D987422F9FBA9F86 /* HapticsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsManager.swift; sourceTree = "<group>"; };
+		AA9E439B9C7949C9AFFB56A3 /* WebRTCClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRTCClient.swift; sourceTree = "<group>"; };
+		B54DE79A3B0248D087F24877 /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		B99CB2251B58443C93BF7913 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D8EB9003AD5446578A041F60 /* AppLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLogger.swift; sourceTree = "<group>"; };
+		DCA83E0E843F49E4B296CB7C /* AvatarVoiceChatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AvatarVoiceChatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E866C1165EE04D949787412A /* AvatarRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarRenderer.swift; sourceTree = "<group>"; };
+		EA0A044EF472422096BE3218 /* SessionConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionConfig.swift; sourceTree = "<group>"; };
+		FCC511675E4245558C300247 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		FEF177EDFA0540C3B78BF3CB /* ConversationMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationMessage.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3D955F8D62DF47EDA482D88D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				493D9E751D6142F7A6A5E24F /* WebRTC in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0C94FC29D4F475CBF15E2B4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0264D42A9077470EA0D2E8AE /* Realtime */ = {
+			isa = PBXGroup;
+			children = (
+				443C3D87D8C842FF8C5E5B71 /* MockRealtimeService.swift */,
+				A88A232AA1CE40939E090F43 /* OpenAIRealtimeService.swift */,
+				8EE53ACB47324BD1AC03D657 /* RealtimeModels.swift */,
+				AA9E439B9C7949C9AFFB56A3 /* WebRTCClient.swift */,
+			);
+			path = Realtime;
+			sourceTree = "<group>";
+		};
+		097753DEFE03488BA6E39EB8 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E090EF5626834F5C84ED89B8 /* Home */,
+				390A03A3099C4AF9950DBC97 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		0A9EB98A42FE4C02946624A0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FEF177EDFA0540C3B78BF3CB /* ConversationMessage.swift */,
+				EA0A044EF472422096BE3218 /* SessionConfig.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2AFD44E439E6497C8A33E5AD /* Avatar */ = {
+			isa = PBXGroup;
+			children = (
+				E866C1165EE04D949787412A /* AvatarRenderer.swift */,
+				A53363D6A1304B8ABB9DD697 /* AvatarView.swift */,
+				333087B53F254CF0A3030A66 /* LocalCartoonAvatarView.swift */,
+			);
+			path = Avatar;
+			sourceTree = "<group>";
+		};
+		390A03A3099C4AF9950DBC97 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7BB1D48402304750B70AECC2 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		42589E9ED9DF41D8B603A97F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				662EB73C7D6248508E991FAF /* AvatarVoiceChatApp.swift */,
+				2107F5172FFE41E4AA873CEF /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		58213E896AEB499887031851 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5BEDF5AA701D46B5BE8FD3D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6784E9225FB44C47876DCFBF /* AvatarVoiceChat.app */,
+				DCA83E0E843F49E4B296CB7C /* AvatarVoiceChatTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5DA786070BB24FABB0870F07 /* AvatarVoiceChatTests */ = {
+			isa = PBXGroup;
+			children = (
+				7317D73D0C914DB3867DC9A8 /* AvatarVoiceChatTests.swift */,
+			);
+			path = AvatarVoiceChatTests;
+			sourceTree = "<group>";
+		};
+		7E24721499C14C6098248EC5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9C9AF550ACED46C48DE99DE9 /* Audio */,
+				0264D42A9077470EA0D2E8AE /* Realtime */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9C9AF550ACED46C48DE99DE9 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				08B032EE9D444FA2AE74B281 /* AmplitudeAnalyzer.swift */,
+				B54DE79A3B0248D087F24877 /* AudioSessionManager.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		B2872D179F2B43B1AD450429 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				D8EB9003AD5446578A041F60 /* AppLogger.swift */,
+				A99ED545D987422F9FBA9F86 /* HapticsManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		CAD07DAD900F4FF0A663AA26 /* AvatarVoiceChat */ = {
+			isa = PBXGroup;
+			children = (
+				42589E9ED9DF41D8B603A97F /* App */,
+				2AFD44E439E6497C8A33E5AD /* Avatar */,
+				CE0696AF437B4F17B38E6C74 /* Config */,
+				097753DEFE03488BA6E39EB8 /* Features */,
+				0A9EB98A42FE4C02946624A0 /* Models */,
+				7E24721499C14C6098248EC5 /* Services */,
+				B2872D179F2B43B1AD450429 /* Utilities */,
+				2FFEBB9585C940E195967FBE /* Info.plist */,
+			);
+			path = AvatarVoiceChat;
+			sourceTree = "<group>";
+		};
+		CE0696AF437B4F17B38E6C74 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				654126FDBE6A46169D715C41 /* APIKeyManager.swift */,
+				0ED5563828FA4CE9AC1B4DC1 /* AppSettings.swift */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		E090EF5626834F5C84ED89B8 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B99CB2251B58443C93BF7913 /* HomeView.swift */,
+				FCC511675E4245558C300247 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		E1F6CEB9630E453DA81221D8 = {
+			isa = PBXGroup;
+			children = (
+				CAD07DAD900F4FF0A663AA26 /* AvatarVoiceChat */,
+				5DA786070BB24FABB0870F07 /* AvatarVoiceChatTests */,
+				5BEDF5AA701D46B5BE8FD3D1 /* Products */,
+				58213E896AEB499887031851 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4AF02779AE854CA5B11321F5 /* AvatarVoiceChat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31F05D235CD14889B84C49D6 /* Build configuration list for PBXNativeTarget "AvatarVoiceChat" */;
+			buildPhases = (
+				D41B50FBAC634A76AC103A40 /* Sources */,
+				3D955F8D62DF47EDA482D88D /* Frameworks */,
+				9FB09E7A2DF84D4A8401C555 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AvatarVoiceChat;
+			packageProductDependencies = (
+				292456BBB6B0410BBBC840A3 /* WebRTC */,
+			);
+			productName = AvatarVoiceChat;
+			productReference = 6784E9225FB44C47876DCFBF /* AvatarVoiceChat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		536CBF2BA3DC468C84CFBA74 /* AvatarVoiceChatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E60EEE05AB1D4071A9FD81A9 /* Build configuration list for PBXNativeTarget "AvatarVoiceChatTests" */;
+			buildPhases = (
+				4A631C8F61BB4F90B418758D /* Sources */,
+				C0C94FC29D4F475CBF15E2B4 /* Frameworks */,
+				62438C3434194B168267F883 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FBAB6C81A9614AF1B6BD0F95 /* PBXTargetDependency */,
+			);
+			name = AvatarVoiceChatTests;
+			productName = AvatarVoiceChatTests;
+			productReference = DCA83E0E843F49E4B296CB7C /* AvatarVoiceChatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D212ABFC388745E09F0D5F68 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 0C97AC1499FF4320B0F5CDCC /* Build configuration list for PBXProject "AvatarVoiceChat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E1F6CEB9630E453DA81221D8;
+			packageReferences = (
+				9DEDB133E71F4D20807350F8 /* XCRemoteSwiftPackageReference "WebRTC" */,
+			);
+			productRefGroup = 5BEDF5AA701D46B5BE8FD3D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4AF02779AE854CA5B11321F5 /* AvatarVoiceChat */,
+				536CBF2BA3DC468C84CFBA74 /* AvatarVoiceChatTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		62438C3434194B168267F883 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9FB09E7A2DF84D4A8401C555 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4A631C8F61BB4F90B418758D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57B571774AAF4ABD9C8B48B6 /* AvatarVoiceChatTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D41B50FBAC634A76AC103A40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8780D323F074C4E9847308E /* AvatarVoiceChatApp.swift in Sources */,
+				4235E08D7E534DBBBEA4DC2B /* ContentView.swift in Sources */,
+				CB5609F7EB7740D284505670 /* AvatarRenderer.swift in Sources */,
+				5F2F41F7C73348D09DD8FFC1 /* AvatarView.swift in Sources */,
+				58DA22DC12FB4FAE96406CDA /* LocalCartoonAvatarView.swift in Sources */,
+				C889255765BC495A932241B3 /* APIKeyManager.swift in Sources */,
+				A84447633BBB4BF3B23DF3B5 /* AppSettings.swift in Sources */,
+				480B6FF6B2F24A0F9EDC22A5 /* HomeView.swift in Sources */,
+				E982F40384BC49F48D6FAD7C /* HomeViewModel.swift in Sources */,
+				73F49A5A45E646279FF35BDF /* SettingsView.swift in Sources */,
+				3EE68DFEBF274C1BA0555949 /* ConversationMessage.swift in Sources */,
+				05958CB441AA46D6B2F31BD8 /* SessionConfig.swift in Sources */,
+				9B83C4DFDD2B42578A05424E /* AmplitudeAnalyzer.swift in Sources */,
+				F5C499953D18488F9753A0DC /* AudioSessionManager.swift in Sources */,
+				F916020115834494838C2CD6 /* MockRealtimeService.swift in Sources */,
+				B434206EA7D2475DA7BF43D3 /* OpenAIRealtimeService.swift in Sources */,
+				46CCB7323D72484B98CE765A /* RealtimeModels.swift in Sources */,
+				1AFF5A2CA24C45379746B746 /* WebRTCClient.swift in Sources */,
+				9473772FD4174945A831C774 /* AppLogger.swift in Sources */,
+				C27A78C51CAC4E5EBBCF283D /* HapticsManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FBAB6C81A9614AF1B6BD0F95 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4AF02779AE854CA5B11321F5 /* AvatarVoiceChat */;
+			targetProxy = D085161A716E41FB99A9D07A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3C46942BC5F642F79DACE315 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M9FTP4PFGA;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AvatarVoiceChat/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.avatarvoicechat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		69FC8163C97A4B518A6D1090 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7BACC4CEAE3E47479CC09791 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.avatarvoicechat.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AvatarVoiceChat.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AvatarVoiceChat";
+			};
+			name = Release;
+		};
+		9877ED941908437896DB821E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FD8791D9B4D74A6CBB5318E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.avatarvoicechat.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AvatarVoiceChat.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AvatarVoiceChat";
+			};
+			name = Debug;
+		};
+		FDC58EAED1984442A908A881 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = M9FTP4PFGA;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AvatarVoiceChat/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.avatarvoicechat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C97AC1499FF4320B0F5CDCC /* Build configuration list for PBXProject "AvatarVoiceChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9877ED941908437896DB821E /* Debug */,
+				69FC8163C97A4B518A6D1090 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31F05D235CD14889B84C49D6 /* Build configuration list for PBXNativeTarget "AvatarVoiceChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDC58EAED1984442A908A881 /* Debug */,
+				3C46942BC5F642F79DACE315 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E60EEE05AB1D4071A9FD81A9 /* Build configuration list for PBXNativeTarget "AvatarVoiceChatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD8791D9B4D74A6CBB5318E4 /* Debug */,
+				7BACC4CEAE3E47479CC09791 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9DEDB133E71F4D20807350F8 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stasel/WebRTC";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 125.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		292456BBB6B0410BBBC840A3 /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9DEDB133E71F4D20807350F8 /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D212ABFC388745E09F0D5F68 /* Project object */;
+}

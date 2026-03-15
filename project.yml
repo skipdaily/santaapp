@@ -1,0 +1,57 @@
+name: AvatarVoiceChat
+
+options:
+  bundleIdPrefix: com.avatarvoicechat
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "14.2"
+  generateEmptyDirectories: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.7"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+
+targets:
+  AvatarVoiceChat:
+    type: application
+    platform: iOS
+    sources:
+      - path: AvatarVoiceChat
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        INFOPLIST_FILE: AvatarVoiceChat/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.avatarvoicechat.app
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_IDENTITY: "Apple Development"
+        ENABLE_BITCODE: "NO"
+    dependencies:
+      - package: WebRTC
+
+  AvatarVoiceChatTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AvatarVoiceChatTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.avatarvoicechat.tests
+    dependencies:
+      - target: AvatarVoiceChat
+
+packages:
+  # Pre-compiled Google WebRTC for iOS.
+  # If this URL is outdated, search GitHub for "WebRTC iOS Swift Package"
+  # and update the URL below. The module import name should be `WebRTC`.
+  # Known alternatives:
+  #   - https://github.com/nickmossdev/WebRTC
+  #   - https://github.com/nicolo-ribaudo/webrtc-build-scripts
+  WebRTC:
+    url: https://github.com/nickmossdev/WebRTC
+    from: "125.0.0"

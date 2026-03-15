@@ -1,0 +1,23 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Generated
+generate_xcodeproj.py
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.ipa
+*.dSYM.zip
+*.dSYM
